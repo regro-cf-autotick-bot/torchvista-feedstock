@@ -1,13 +1,13 @@
 {% set name = "torchvista" %}
-{% set version = "0.2.12" %}
+{% set version = "0.2.13" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/torchvista-{{ version }}.tar.gz
-  sha256: 506db45346e844da79fb7ca690b0f7bb9bd77dbb76aa75c0920c9d51773e82a9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/torchvista-{{ version }}.tar.gz
+  sha256: edb8db0681e3180151f3e1f1787c1913038e4e9d9e6685c4efa670c80471eff5
 
 build:
   noarch: python
